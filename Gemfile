@@ -25,4 +25,8 @@ gem 'rake', :require => false
 
 gem 'openvox', ENV.fetch('OPENVOX_GEM_VERSION', [">= 7", "< 9"]), :require => false, :groups => [:test]
 
+gem 'rexml', '>= 3.4.2', :require => false
+
+gem "activesupport", ">= 6.1.7.3", :require => false
+
 # vim: syntax=ruby
